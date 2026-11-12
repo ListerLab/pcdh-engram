@@ -1,0 +1,6 @@
+10x/data/*
+vizgen/data/*
+!10x/data/.gitkeep
+!vizgen/data/.gitkeep
+.ipynb_checkpoints/
+__pycache__/
